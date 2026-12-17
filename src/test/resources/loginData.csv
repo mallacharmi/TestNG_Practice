@@ -1,0 +1,5 @@
+username,password,expectedResult
+standard_user,secret_sauce,True
+locked_out_user,secret_sauce,False
+invalid_user,wrong123,False
+problem_user,secret_sauce,True
